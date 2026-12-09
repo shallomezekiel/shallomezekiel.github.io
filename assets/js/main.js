@@ -63,25 +63,24 @@ if (typeof ScrollReveal !== "undefined") {
   sr.reveal(".home__social-icon", { interval: 120, origin: "bottom" });
 
   // Section headers
-  sr.reveal(".sec-head", {});
+  sr.reveal(".sec-title", {});
 
   // About
   sr.reveal(".about__media", { origin: "left" });
   sr.reveal(".about__body", { origin: "right" });
 
   // Skills
-  sr.reveal(".domain", { interval: 90 });
-  sr.reveal(".tools__row", { interval: 80 });
+  sr.reveal(".skillrow", { interval: 70 });
 
   // Experience
-  sr.reveal(".tl-item", { interval: 90, origin: "bottom" });
+  sr.reveal(".tl-item", { interval: 80, origin: "bottom" });
 
   // Research
   sr.reveal(".research__main", { origin: "left" });
-  sr.reveal(".panel", { interval: 100, origin: "right" });
+  sr.reveal(".panel", { interval: 90, origin: "right" });
 
   // Projects
-  sr.reveal(".proj", { interval: 90, origin: "bottom" });
+  sr.reveal(".proj", { interval: 80, origin: "bottom" });
 
   // Contact
   sr.reveal(".contact__intro", { origin: "left" });
